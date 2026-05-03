@@ -168,6 +168,12 @@ private:
         KeyComboTogglePointerRegionLock,
         KeyComboQuitAndExit,
         KeyComboToggleKeyboardGrab,
+#ifdef DEBUG_MIC_AB_CAPTURE
+        // Debug-only: trigger client-side mic A/B capture (Ctrl+Alt+Shift+R).
+        // Compiled out unless DEBUG_MIC_AB_CAPTURE is defined at build time.
+        // See docs/development/mic-ab-capture.md.
+        KeyComboMicABCapture,
+#endif
         KeyComboMax
     };
 
